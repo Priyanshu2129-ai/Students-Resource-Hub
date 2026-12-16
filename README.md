@@ -13,7 +13,7 @@ It provides students with branch-wise academic resources, AI-powered study assis
 ### 🚀 Student Resources Hub
 
 **Live Website:**
-https://student-resources-1vnzb3d3d-student-resource-hub1.vercel.app/
+(https://students-resource-hub.vercel.app/)
 
 > The application is deployed online, so users can access it without running the project on a local computer.
 
